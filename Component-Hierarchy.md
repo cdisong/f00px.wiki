@@ -3,13 +3,20 @@
 ## General
 * `App`
   * `NavBar`
+    * `SessionButtonsContainer` + `SessionButtons`
+      * State: `session`
   * `MainPage`
   * `Footer`
 
 ## Login Modal 
-* `SessionForm` 
+* `MainPage` 
+  * `SessionForm`
+
+
 ## Sign Up Modal 
-* `NewUserForm` 
+* `MainPage`
+  * `NewUserForm` 
+
 ## Dashboard 
 * `NavBar`
 * `MainPage`
@@ -17,16 +24,39 @@
     * `PhotoIndex`
       * `PhotoIndexItem` 
 * `Footer` 
+
 ## User Profile 
 * `NavBar`
 * `MainPage`
   * `UserProfileContainer` 
-  * `
-* Footer 
-## Photo Upload Page 
+    * State: `session.currentUser[:id]`
+    * State: `session.currentUser[:followers]`
+    * State: `session.currentUser[:following]`
+  * `PhotoIndexContainer`
+    * `PhotoIndex`
+      * `PhotoIndexItem`
+        * State: `photos[:id]`
+* `Footer` 
 
+## Photo Upload Page
+* `NavBar`
+* `MainPage`
+  * `PhotoUploadContainer` 
+  * `PhotoInformationContainer`
+    * `PhotoDescriptionForm`
+    * `UploadButtonsContainer`
+* `Footer` 
 
- 
+## Following/Followers Page 
+* `NavBar`
+* `MainPage`
+  * `FollowingUsersContainer` 
+    * `UserIndex`
+      * `UserIndexItem`
+  * `FollowerUsersContainer`
+    * `UserIndex`
+      * `UserIndexItem`
+* `Footer` 
 
 
  
