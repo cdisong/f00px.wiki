@@ -2,9 +2,9 @@
 
 ## General
 * App
-* * NavBar
-* * MainPage
-* * Footer
+  * NavBar
+  * MainPage
+  * Footer
 
 ## Login Modal 
 * SessionForm 
@@ -13,15 +13,15 @@
 ## Dashboard 
 * NavBar
 * MainPage
-* * PhotoIndexContainer 
-* * * PhotoIndex 
-* * * * PhotoIndexItem 
+  * PhotoIndexContainer 
+  * * PhotoIndex 
+  * * * PhotoIndexItem 
 * Footer 
 ## User Profile 
 * NavBar
 * MainPage
-* * UserProfileContainer 
-* * P
+  * UserProfileContainer 
+  * 
 * Footer 
 ## Photo Upload Page 
 
