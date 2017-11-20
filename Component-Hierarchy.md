@@ -1,28 +1,28 @@
 # F00px Component Hierarchy
 
 ## General
-    * App
-    * * NavBar
-    * * MainPage
-    * * Footer
+* App
+* * NavBar
+* * MainPage
+* * Footer
 
 ## Login Modal 
-    * SessionForm 
+* SessionForm 
 ## Sign Up Modal 
-    * NewUserForm 
+* NewUserForm 
 ## Dashboard 
-    * NavBar
-    * MainPage
-    * * PhotoIndexContainer 
-    * * * PhotoIndex 
-    * * * * PhotoIndexItem 
-    * Footer 
+* NavBar
+* MainPage
+* * PhotoIndexContainer 
+* * * PhotoIndex 
+* * * * PhotoIndexItem 
+* Footer 
 ## User Profile 
-    * NavBar
-    * MainPage
-    * * UserProfileContainer 
-    * * P
-    * Footer 
+* NavBar
+* MainPage
+* * UserProfileContainer 
+* * P
+* Footer 
 ## Photo Upload Page 
 
 
