@@ -1,13 +1,13 @@
 
 
 
-* [Welcome Page](https://imgur.com/yOqLS2t.png)
-* [Login Modal](https://imgur.com/um4N26u.png)
-* [Sign Up Modal](https://imgur.com/7hb63Pr.png)
-* [Dashboard](https://imgur.com/p0J5lrS.png)
-* [User Profile](https://imgur.com/xkl6tSO.png)
-* [Photo Upload Page](https://imgur.com/pfGjwla.png)
-* [Following/Followers Page](https://imgur.com/b5usEog.png)
+* ![Welcome Page](https://imgur.com/yOqLS2t.png)
+* ![Login Modal](https://imgur.com/um4N26u.png)
+* ![Sign Up Modal](https://imgur.com/7hb63Pr.png)
+* ![Dashboard](https://imgur.com/p0J5lrS.png)
+* ![User Profile](https://imgur.com/xkl6tSO.png)
+* ![Photo Upload Page](https://imgur.com/pfGjwla.png)
+* ![Following/Followers Page](https://imgur.com/b5usEog.png)
 
 
 
