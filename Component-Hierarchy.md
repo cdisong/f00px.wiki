@@ -16,6 +16,16 @@
     * * PhotoIndexContainer 
     * * * PhotoIndex 
     * * * * PhotoIndexItem 
+    * Footer 
+## User Profile 
+    * NavBar
+    * MainPage
+    * * UserProfileContainer 
+    * * P
+    * Footer 
+## Photo Upload Page 
+
+
  
 
 
