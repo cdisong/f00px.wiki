@@ -19,4 +19,7 @@
 | `created_at` | datetime | not null| 
 | `updated_at` | datetime | not null| 
 
-
+## `Followers`
+| Column Name | Data Type | Details | 
+ | :-----:| :-----:| :----:|
+|
