@@ -12,3 +12,5 @@
 * `GET /api/photos/:id`
 * `POST /api/photos`
 * `DELETE /api/photos/:id`
+### `profile`
+* `GET /api/user/:id`
