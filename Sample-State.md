@@ -19,22 +19,22 @@
                 id: 72, 
                 username: 'seventyseven',
                 image_url: "/assets/profilePhoto/me.jpg"
-                photos: [array of photo ids], 
+                photos: [array of photo ids],
+                followers: [array of follower ids],
+                following: [array of following ids]
               }, 
               34: {
                 id: 34, 
                 username: 'hahahi', 
                 image_url: "https://imgur.com/83Jdlajs.png"
                 photos: [array of photo ids],
+                followers: [array of follower ids],
+                following: [array of following ids]
               }
             },
             session: {
               currentUser: {
-                id: 13,
-                username: 'cdisong',
-                image_url: "/assets/profilePhoto/me.jpg",
-                followers: [array of follower ids],
-                following: [array of following ids]
+                id: 13
               }
             }
             ui: {
