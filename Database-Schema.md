@@ -12,8 +12,8 @@
  | :-----:| :-----:| :----:|
 |`id`| integer | not null, primary key|
 |`username`| string | not null, indexed, unique |
-|`follower_id` | integer | | 
-|`following_id` | integer | |
+|`description` | text | | 
+|`profile_img_url` | string | |
 |`password_digest`| string | not null |
 | `session_token` | string | not null, indexed, unique|
 | `created_at` | datetime | not null| 
