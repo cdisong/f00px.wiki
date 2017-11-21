@@ -6,6 +6,7 @@
 |`id`| integer | not null, primary key|
 |`author_id`| integer | not null|
 |`description`| text | |
+|`image_url`| string| not null|
 
 ## `Users`
 | Column Name | Data Type | Details | 
