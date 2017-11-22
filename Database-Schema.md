@@ -23,4 +23,5 @@
 ## `Followers`
 | Column Name | Data Type | Details | 
  | :-----:| :-----:| :----:|
-|follower_id? | string | |
+|follower_id | integer | not null |
+|user_id | integer | not null |
