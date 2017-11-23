@@ -31,14 +31,17 @@
                 followers: [array of follower ids],
                 following: [array of following ids]
               }
-            },
-            session: {
-              currentUser: {
-                id: 13
-              }
             }
-            ui: {
-              loading: true/false
+          }, 
+          session: {
+            currentUser: {
+              id: 13
             }
+          }
+          ui: {
+            loading: true/false
+          }
+          errors: {
+            sessionErrors: []
           }
         }
