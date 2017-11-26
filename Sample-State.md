@@ -42,6 +42,7 @@
             loading: true/false
           }
           errors: {
-            sessionErrors: []
+            sessionErrors: [],
+            photoErrors: []
           }
         }
