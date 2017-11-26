@@ -43,6 +43,5 @@
           }
           errors: {
             sessionErrors: []
-            photoErrors: []
           }
         }
