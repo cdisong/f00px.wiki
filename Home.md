@@ -1,8 +1,7 @@
 Welcome to the f00px wiki!
 
 # f00px Proposal
-
-[f00px Heroku] (this link doesn't work yet heh) 
+![f00px live!](https://f00px.herokuapp.com/) 
 
 + [MVP List](mvp-list)
 + [Database Schema](database-schema)
