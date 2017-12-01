@@ -1,6 +1,7 @@
 Welcome to the f00px wiki!
 
 # f00px Proposal
+
 ![f00px live!](https://f00px.herokuapp.com/) 
 
 + [MVP List](mvp-list)
